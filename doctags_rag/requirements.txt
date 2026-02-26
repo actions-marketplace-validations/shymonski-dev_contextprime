@@ -41,7 +41,7 @@ python-louvain==0.16
 leidenalg==0.10.2
 python-igraph==0.11.4
 pyvis==0.3.2
-matplotlib==3.8.2
+matplotlib==3.10.8
 
 # RAPTOR Summarization Dependencies
 umap-learn==0.5.5
