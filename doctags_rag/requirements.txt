@@ -28,7 +28,7 @@ qdrant-client==1.17.0
 openai>=1.56.0
 sentence-transformers==2.6.1
 transformers==4.36.2
-sentencepiece==0.1.99
+sentencepiece==0.2.1
 
 # Knowledge Graph Tools
 networkx==3.2.1
