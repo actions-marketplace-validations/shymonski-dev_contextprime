@@ -7,7 +7,7 @@ python-multipart==0.0.22
 # Document Processing
 paddleocr==2.7.0; platform_machine != "aarch64"
 paddlepaddle==3.2.0; platform_machine != "aarch64"
-pdf2image==1.16.3
+pdf2image==1.17.0
 PyPDF2==3.0.1
 python-docx==1.1.0
 beautifulsoup4==4.12.2
